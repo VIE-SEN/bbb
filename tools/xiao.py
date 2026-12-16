@@ -56,6 +56,9 @@ def replace_drpy_path(site):
         if isinstance(val, str) and val == "./js/drpy2.min.js":
             site[field] = "./lib/drpy2.min.js"
 
+
+
+
 def patch_douban_site(sites):
     """将豆瓣源替换为本工程兼容的 QuickJS 爬虫 ./js/douban.js"""
     for site in sites:
@@ -68,7 +71,8 @@ def patch_douban_site(sites):
             site["quickSearch"] = 0
             print("✅ 豆瓣源已替换为: ./js/douban.js")
     return sites
-    
+
+
 def remove_incompatible_sites(sites):
     """删除本工程 QuickJS 不兼容的 drpy JS 源（保留已重写的豆瓣源）"""
     kept = []
@@ -144,6 +148,8 @@ if __name__ == "__main__":
         filtered_sites = [s for s in filtered_sites if s.get("key") not in remove_keys]
     filtered_sites = dedupe_by_name(dianshi_sites, filtered_sites)
     dianshi["sites"] = insert_sites_at_key(dianshi_sites, filtered_sites, "电影天堂")
+    dianshi["sites"] = patch_douban_site(dianshi["sites"])
+    dianshi["sites"] = remove_incompatible_sites(dianshi["sites"])
 
     # 6. 删除指定的站点
     # before_count = len(dianshi["sites"])
