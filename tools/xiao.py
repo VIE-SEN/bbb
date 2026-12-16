@@ -68,6 +68,22 @@ def patch_douban_site(sites):
             site["quickSearch"] = 0
             print("✅ 豆瓣源已替换为: ./js/douban.js")
     return sites
+    
+def remove_incompatible_sites(sites):
+    """删除本工程 QuickJS 不兼容的 drpy JS 源（保留已重写的豆瓣源）"""
+    kept = []
+    removed = []
+    for site in sites:
+        api = site.get("api") if isinstance(site, dict) else None
+        if isinstance(api, str):
+            low = api.lower()
+            if "drpy2" in low or "drpy.min.js" in low or "drpy.js" in low or "cloud.min.js" in low:
+                removed.append(site.get("key") or site.get("name"))
+                continue
+        kept.append(site)
+    if removed:
+        print(f"✅ 删除不兼容的 JS 站点 {len(removed)} 个: {', '.join(str(k) for k in removed)}")
+    return kept
 
 
 def insert_sites_at_key(base_sites, insert_sites, key_marker):
