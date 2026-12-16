@@ -56,7 +56,18 @@ def replace_drpy_path(site):
         if isinstance(val, str) and val == "./js/drpy2.min.js":
             site[field] = "./lib/drpy2.min.js"
 
-
+def patch_douban_site(sites):
+    """将豆瓣源替换为本工程兼容的 QuickJS 爬虫 ./js/douban.js"""
+    for site in sites:
+        if not isinstance(site, dict):
+            continue
+        if site.get("key") == "drpy_js_豆瓣" or site.get("name") == "搜索 • 豆瓣":
+            site["api"] = "./js/douban.js"
+            site.pop("ext", None)
+            site["searchable"] = 1
+            site["quickSearch"] = 0
+            print("✅ 豆瓣源已替换为: ./js/douban.js")
+    return sites
 
 
 def insert_sites_at_key(base_sites, insert_sites, key_marker):
