@@ -12,6 +12,13 @@ const HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36 MicroMessenger/7.0.9.501 NetType/WIFI MiniProgramEnv/Windows WindowsWechat"
 };
 
+// 豆瓣图片有防盗链，追加 FongMi 支持的图片请求头后缀（ImgUtil.getUrl 会解析并去掉该后缀）
+const IMG_HEADER = "@Referer=https://api.douban.com/@User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/113.0.0.0%20Safari/537.36";
+
+function withImgHeader(pic) {
+    return pic && pic.indexOf("@") === -1 ? pic + IMG_HEADER : pic;
+}
+
 const CLASSES = [
     {type_id: "interests", type_name: "我的豆瓣"},
     {type_id: "hot_gaia", type_name: "热门电影"},
