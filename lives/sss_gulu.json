@@ -1,0 +1,2563 @@
+{
+  "lives": [{
+    "name": "直播",
+    "epg": "http://116.62.107.79/utu/diyp.php?ch={name}&date={date}",
+    "groups": [
+      {
+        "name": "咕噜·卫视频道",
+        "channel": [
+          {
+            "name": "浙江卫视",
+            "urls": [
+              "zb-zjws"
+            ]
+          },
+          {
+            "name": "北京卫视",
+            "urls": [
+              "zb-bjws"
+            ]
+          },
+          {
+            "name": "湖南卫视",
+            "urls": [
+              "zb-hunws"
+            ]
+          },
+          {
+            "name": "江苏卫视",
+            "urls": [
+              "zb-jsws"
+            ]
+          },
+          {
+            "name": "东方卫视",
+            "urls": [
+              "zb-dfws"
+            ]
+          },
+          {
+            "name": "山东卫视",
+            "urls": [
+              "zb-sdws"
+            ]
+          },
+          {
+            "name": "广东卫视",
+            "urls": [
+              "zb-gdws"
+            ]
+          },
+          {
+            "name": "江西卫视",
+            "urls": [
+              "zb-jxws"
+            ]
+          },
+          {
+            "name": "河南卫视",
+            "urls": [
+              "zb-henws"
+            ]
+          },
+          {
+            "name": "湖北卫视",
+            "urls": [
+              "zb-hubws"
+            ]
+          },
+          {
+            "name": "吉林卫视",
+            "urls": [
+              "zb-jlws"
+            ]
+          },
+          {
+            "name": "青海卫视",
+            "urls": [
+              "zb-qhws"
+            ]
+          },
+          {
+            "name": "海南卫视",
+            "urls": [
+              "zb-hainws"
+            ]
+          },
+          {
+            "name": "辽宁卫视",
+            "urls": [
+              "zb-lnws"
+            ]
+          },
+          {
+            "name": "宁夏卫视",
+            "urls": [
+              "zb-nxws"
+            ]
+          },
+          {
+            "name": "重庆卫视",
+            "urls": [
+              "zb-cqws"
+            ]
+          },
+          {
+            "name": "东南卫视",
+            "urls": [
+              "zb-dnws"
+            ]
+          },
+          {
+            "name": "大湾区卫视",
+            "urls": [
+              "zb-dwqws"
+            ]
+          },
+          {
+            "name": "三沙卫视",
+            "urls": [
+              "zb-ssws"
+            ]
+          },
+          {
+            "name": "嘉佳卡通",
+            "urls": [
+              "zb-jjkt"
+            ]
+          },
+          {
+            "name": "优漫卡通",
+            "urls": [
+              "zb-ymkt"
+            ]
+          },
+          {
+            "name": "江苏教育",
+            "urls": [
+              "zb-jsjy"
+            ]
+          },
+          {
+            "name": "山东教育",
+            "urls": [
+              "zb-sdjy"
+            ]
+          },
+          {
+            "name": "兵团卫视",
+            "urls": [
+              "zb-btws"
+            ]
+          },
+          {
+            "name": "河北卫视",
+            "urls": [
+              "zb-hebws"
+            ]
+          },
+          {
+            "name": "黑龙江卫视",
+            "urls": [
+              "zb-hljws"
+            ]
+          },
+          {
+            "name": "延边卫视",
+            "urls": [
+              "zb-ybws"
+            ]
+          },
+          {
+            "name": "西藏卫视",
+            "urls": [
+              "zb-xzws"
+            ]
+          },
+          {
+            "name": "西藏藏语卫视",
+            "urls": [
+              "zb-xzzy"
+            ]
+          },
+          {
+            "name": "山西卫视",
+            "urls": [
+              "zb-sxws"
+            ]
+          },
+          {
+            "name": "陕西卫视",
+            "urls": [
+              "zb-shanxws"
+            ]
+          },
+          {
+            "name": "农林卫视",
+            "urls": [
+              "zb-nlws"
+            ]
+          },
+          {
+            "name": "内蒙古卫视",
+            "urls": [
+              "zb-nmgws"
+            ]
+          },
+          {
+            "name": "内蒙古蒙语卫视",
+            "urls": [
+              "zb-nmmyws"
+            ]
+          },
+          {
+            "name": "海峡卫视",
+            "urls": [
+              "zb-hxws"
+            ]
+          },
+          {
+            "name": "厦门卫视",
+            "urls": [
+              "zb-xmws"
+            ]
+          },
+          {
+            "name": "甘肃卫视",
+            "urls": [
+              "zb-gsws"
+            ]
+          },
+          {
+            "name": "新疆卫视",
+            "urls": [
+              "zb-xjws"
+            ]
+          },
+          {
+            "name": "云南卫视",
+            "urls": [
+              "zb-ynws"
+            ]
+          },
+          {
+            "name": "深圳卫视",
+            "urls": [
+              "zb-szws"
+            ]
+          },
+          {
+            "name": "天津卫视",
+            "urls": [
+              "zb-tjws"
+            ]
+          },
+          {
+            "name": "安徽卫视",
+            "urls": [
+              "zb-ahws"
+            ]
+          },
+          {
+            "name": "广西卫视",
+            "urls": [
+              "zb-gxws"
+            ]
+          },
+          {
+            "name": "四川卫视",
+            "urls": [
+              "zb-scws"
+            ]
+          },
+          {
+            "name": "贵州卫视",
+            "urls": [
+              "zb-gzws"
+            ]
+          },
+          {
+            "name": "青海安多卫视",
+            "urls": [
+              "zb-qhadws"
+            ]
+          },
+          {
+            "name": "浙江钱江",
+            "urls": [
+              "zb-zjqj"
+            ]
+          },
+          {
+            "name": "浙江经济生活",
+            "urls": [
+              "zb-zjjjsh"
+            ]
+          },
+          {
+            "name": "浙江教科影视",
+            "urls": [
+              "zb-zjjkys"
+            ]
+          },
+          {
+            "name": "浙江民生休闲",
+            "urls": [
+              "zb-zjmsxx"
+            ]
+          },
+          {
+            "name": "浙江新闻",
+            "urls": [
+              "zb-zjxw"
+            ]
+          },
+          {
+            "name": "浙江少儿",
+            "urls": [
+              "zb-zjse"
+            ]
+          },
+          {
+            "name": "浙江国际",
+            "urls": [
+              "zb-zjgj"
+            ]
+          },
+          {
+            "name": "浙江好易购",
+            "urls": [
+              "zb-zjhyg"
+            ]
+          },
+          {
+            "name": "浙江之江纪录",
+            "urls": [
+              "zb-zjzjjl"
+            ]
+          },
+          {
+            "name": "湖南经视",
+            "urls": [
+              "zb-hunjs"
+            ]
+          },
+          {
+            "name": "金鹰卡通",
+            "urls": [
+              "zb-jykt"
+            ]
+          },
+          {
+            "name": "金鹰纪实",
+            "urls": [
+              "zb-jyjs"
+            ]
+          },
+          {
+            "name": "快乐垂钓",
+            "urls": [
+              "zb-klcd"
+            ]
+          },
+          {
+            "name": "先锋乒羽",
+            "urls": [
+              "zb-xfpy"
+            ]
+          },
+          {
+            "name": "湖南都市",
+            "urls": [
+              "zb-hunds"
+            ]
+          },
+          {
+            "name": "湖南电视剧",
+            "urls": [
+              "zb-hndsj"
+            ]
+          },
+          {
+            "name": "湖南公共",
+            "urls": [
+              "zb-hungg"
+            ]
+          },
+          {
+            "name": "湖南国际",
+            "urls": [
+              "zb-hungj"
+            ]
+          },
+          {
+            "name": "湖南娱乐",
+            "urls": [
+              "zb-hunyl"
+            ]
+          },
+          {
+            "name": "湖南快乐购",
+            "urls": [
+              "zb-klg"
+            ]
+          },
+          {
+            "name": "湖南茶频道",
+            "urls": [
+              "zb-cpd"
+            ]
+          },
+          {
+            "name": "湖南电影",
+            "urls": [
+              "zb-hndy"
+            ]
+          },
+          {
+            "name": "长沙新闻",
+            "urls": [
+              "zb-csxw"
+            ]
+          },
+          {
+            "name": "长沙政法",
+            "urls": [
+              "zb-cszf"
+            ]
+          },
+          {
+            "name": "长沙女性",
+            "urls": [
+              "zb-csnx"
+            ]
+          },
+          {
+            "name": "CETV1",
+            "urls": [
+              "zb-cetv1"
+            ]
+          },
+          {
+            "name": "CETV2",
+            "urls": [
+              "zb-cetv2"
+            ]
+          },
+          {
+            "name": "CETV4",
+            "urls": [
+              "zb-cetv4"
+            ]
+          },
+          {
+            "name": "上海新闻综合",
+            "urls": [
+              "zb-shxwzh"
+            ]
+          },
+          {
+            "name": "上海新纪实",
+            "urls": [
+              "zb-shxjs"
+            ]
+          },
+          {
+            "name": "上海魔都眼",
+            "urls": [
+              "zb-shmdy"
+            ]
+          },
+          {
+            "name": "上海第一财经",
+            "urls": [
+              "zb-shdycj"
+            ]
+          },
+          {
+            "name": "上海都市频道",
+            "urls": [
+              "zb-shdspd"
+            ]
+          },
+          {
+            "name": "上海五星体育",
+            "urls": [
+              "zb-shwxty"
+            ]
+          },
+          {
+            "name": "东方财经",
+            "urls": [
+              "zb-dfcj"
+            ]
+          },
+          {
+            "name": "上海生活时尚",
+            "urls": [
+              "zb-shss"
+            ]
+          },
+          {
+            "name": "金色学堂",
+            "urls": [
+              "zb-jsxt"
+            ]
+          },
+          {
+            "name": "上海教育",
+            "urls": [
+              "zb-shjy"
+            ]
+          },
+          {
+            "name": "游戏风云",
+            "urls": [
+              "zb-yxfy"
+            ]
+          },
+          {
+            "name": "法治天地",
+            "urls": [
+              "zb-fztd"
+            ]
+          },
+          {
+            "name": "上视东方影视",
+            "urls": [
+              "zb-ssdfys"
+            ]
+          },
+          {
+            "name": "山西经济",
+            "urls": [
+              "zb-sxjj"
+            ]
+          },
+          {
+            "name": "山西影视",
+            "urls": [
+              "zb-sxys"
+            ]
+          },
+          {
+            "name": "山西社会与法治",
+            "urls": [
+              "zb-sxfz"
+            ]
+          },
+          {
+            "name": "山西文体生活",
+            "urls": [
+              "zb-sxwt"
+            ]
+          },
+          {
+            "name": "山西黄河",
+            "urls": [
+              "zb-sxhh"
+            ]
+          },
+          {
+            "name": "太原新闻综合",
+            "urls": [
+              "zb-sxtyxwzh"
+            ]
+          },
+          {
+            "name": "阳泉新闻综合",
+            "urls": [
+              "zb-sxyqxwzh"
+            ]
+          },
+          {
+            "name": "长治新闻综合",
+            "urls": [
+              "zb-sxczxwzh"
+            ]
+          },
+          {
+            "name": "晋城新闻综合",
+            "urls": [
+              "zb-sxjcxwzh"
+            ]
+          },
+          {
+            "name": "朔州新闻综合",
+            "urls": [
+              "zb-sxszxwzh"
+            ]
+          },
+          {
+            "name": "晋中新闻综合",
+            "urls": [
+              "zb-sxjzxwzh"
+            ]
+          },
+          {
+            "name": "运城新闻综合",
+            "urls": [
+              "zb-sxycxwzh"
+            ]
+          },
+          {
+            "name": "忻州新闻综合",
+            "urls": [
+              "zb-sxxzzh"
+            ]
+          },
+          {
+            "name": "临汾新闻综合",
+            "urls": [
+              "zb-sxlfxwzh"
+            ]
+          },
+          {
+            "name": "吕梁新闻综合",
+            "urls": [
+              "zb-sxllxwzh"
+            ]
+          },
+          {
+            "name": "太原经济生活",
+            "urls": [
+              "zb-tyjjsh"
+            ]
+          },
+          {
+            "name": "太原社教法制",
+            "urls": [
+              "zb-tysjfz"
+            ]
+          },
+          {
+            "name": "太原影视",
+            "urls": [
+              "zb-tyyspd"
+            ]
+          },
+          {
+            "name": "太原文体",
+            "urls": [
+              "zb-tywtpd"
+            ]
+          },
+          {
+            "name": "太原佰乐购",
+            "urls": [
+              "zb-tyblg"
+            ]
+          },
+          {
+            "name": "太原城市",
+            "urls": [
+              "zb-tycssh"
+            ]
+          },
+          {
+            "name": "太原教育",
+            "urls": [
+              "zb-tyjypd"
+            ]
+          },
+          {
+            "name": "大同新闻综合",
+            "urls": [
+              "zb-dtxwzh"
+            ]
+          },
+          {
+            "name": "大同公共频道",
+            "urls": [
+              "zb-dtggpd'"
+            ]
+          },
+          {
+            "name": "大同煤都生活",
+            "urls": [
+              "zb-dtmdsh"
+            ]
+          },
+          {
+            "name": "陕西新闻资讯",
+            "urls": [
+              "zb-xwzx"
+            ]
+          },
+          {
+            "name": "陕西都市青春",
+            "urls": [
+              "zb-dsqc"
+            ]
+          },
+          {
+            "name": "秦腔频道",
+            "urls": [
+              "zb-qqpd"
+            ]
+          },
+          {
+            "name": "乐家购物",
+            "urls": [
+              "zb-ljgw"
+            ]
+          },
+          {
+            "name": "移动电视",
+            "urls": [
+              "zb-ydds"
+            ]
+          },
+          {
+            "name": "陕西都市青春频道",
+            "urls": [
+              "zb-sxdsqcpd"
+            ]
+          },
+          {
+            "name": "陕西秦腔频道",
+            "urls": [
+              "zb-sxqkpd"
+            ]
+          },
+          {
+            "name": "陕西新闻资讯频道",
+            "urls": [
+              "zb-sxxwzxpd"
+            ]
+          },
+          {
+            "name": "陕西体育休闲频道",
+            "urls": [
+              "zb-sxtyxxpd"
+            ]
+          },
+          {
+            "name": "甘肃文化影视",
+            "urls": [
+              "zb-gswsys"
+            ]
+          },
+          {
+            "name": "甘肃公共应急",
+            "urls": [
+              "zb-gsggyj"
+            ]
+          },
+          {
+            "name": "甘肃少儿频道",
+            "urls": [
+              "zb-gssepd"
+            ]
+          },
+          {
+            "name": "甘肃科教频道",
+            "urls": [
+              "zb-gskjpd"
+            ]
+          },
+          {
+            "name": "甘肃移动电视",
+            "urls": [
+              "zb-gsydds"
+            ]
+          },
+          {
+            "name": "甘肃证券服务",
+            "urls": [
+              "zb-gszjfw"
+            ]
+          },
+          {
+            "name": "云南娱乐频道",
+            "urls": [
+              "zb-ynylpd"
+            ]
+          },
+          {
+            "name": "保山一套频道",
+            "urls": [
+              "zb-bsytpd"
+            ]
+          },
+          {
+            "name": "巍山综合频道",
+            "urls": [
+              "zb-wszhpd"
+            ]
+          },
+          {
+            "name": "云龙综合频道",
+            "urls": [
+              "zb-ylzhpd"
+            ]
+          },
+          {
+            "name": "陆良电视台",
+            "urls": [
+              "zb-lldst"
+            ]
+          },
+          {
+            "name": "元江综合频道",
+            "urls": [
+              "zb-yjzhpd"
+            ]
+          },
+          {
+            "name": "红河新闻综合",
+            "urls": [
+              "zb-hhxwzh"
+            ]
+          },
+          {
+            "name": "临沧一套",
+            "urls": [
+              "zb-lc1t"
+            ]
+          },
+          {
+            "name": "临沧二套",
+            "urls": [
+              "zb-lc2t"
+            ]
+          },
+          {
+            "name": "福贡综合",
+            "urls": [
+              "zb-fgzhpd"
+            ]
+          },
+          {
+            "name": "贡山综合",
+            "urls": [
+              "zb-gszhpd"
+            ]
+          },
+          {
+            "name": "沪水综合",
+            "urls": [
+              "zb-hszhpd"
+            ]
+          },
+          {
+            "name": "易门综合频道",
+            "urls": [
+              "zb-ymzhpd"
+            ]
+          },
+          {
+            "name": "绿春综合频道",
+            "urls": [
+              "zb-lczhpd"
+            ]
+          },
+          {
+            "name": "丘北电视台",
+            "urls": [
+              "zb-qbdst"
+            ]
+          },
+          {
+            "name": "昆明教育",
+            "urls": [
+              "zb-kmjy"
+            ]
+          },
+          {
+            "name": "普洱1台",
+            "urls": [
+              "zb-per1"
+            ]
+          },
+          {
+            "name": "麻栗坡电视台",
+            "urls": [
+              "zb-mlpdst"
+            ]
+          },
+          {
+            "name": "绥江电视台",
+            "urls": [
+              "zb-suijdst"
+            ]
+          },
+          {
+            "name": "迪庆综合频道",
+            "urls": [
+              "zb-dqzhpd"
+            ]
+          },
+          {
+            "name": "迪庆藏语频道",
+            "urls": [
+              "zb-dqzypd"
+            ]
+          },
+          {
+            "name": "河南都市",
+            "urls": [
+              "zb-hnds"
+            ]
+          },
+          {
+            "name": "河南民生",
+            "urls": [
+              "zb-hnms"
+            ]
+          },
+          {
+            "name": "河南法治",
+            "urls": [
+              "zb-hmfz"
+            ]
+          },
+          {
+            "name": "河南电视剧",
+            "urls": [
+              "zb-hndsj"
+            ]
+          },
+          {
+            "name": "河南新闻",
+            "urls": [
+              "zb-hnxw"
+            ]
+          },
+          {
+            "name": "欢腾购物",
+            "urls": [
+              "zb-htgw"
+            ]
+          },
+          {
+            "name": "河南公共",
+            "urls": [
+              "zb-hngg"
+            ]
+          },
+          {
+            "name": "河南乡村",
+            "urls": [
+              "zb-hnxc"
+            ]
+          },
+          {
+            "name": "河南国际",
+            "urls": [
+              "zb-hngj"
+            ]
+          },
+          {
+            "name": "河南梨园",
+            "urls": [
+              "zb-hnly"
+            ]
+          },
+          {
+            "name": "文物宝库",
+            "urls": [
+              "zb-wwbk"
+            ]
+          },
+          {
+            "name": "武术世界",
+            "urls": [
+              "zb-wspd",
+              "zb-wssj"
+            ]
+          },
+          {
+            "name": "晴彩中原",
+            "urls": [
+              "zb-jczy"
+            ]
+          },
+          {
+            "name": "移动戏曲",
+            "urls": [
+              "zb-ydxj"
+            ]
+          },
+          {
+            "name": "象视界",
+            "urls": [
+              "zb-xsj"
+            ]
+          },
+          {
+            "name": "国学频道",
+            "urls": [
+              "zb-gxpd"
+            ]
+          },
+          {
+            "name": "郑州新闻综合",
+            "urls": [
+              "zb-zzxwzh"
+            ]
+          },
+          {
+            "name": "开封新闻综合",
+            "urls": [
+              "zb-kfxwzh"
+            ]
+          },
+          {
+            "name": "洛阳新闻综合",
+            "urls": [
+              "zb-lyxwzh"
+            ]
+          },
+          {
+            "name": "平顶山新闻综合",
+            "urls": [
+              "zb-pdsxwzh"
+            ]
+          },
+          {
+            "name": "安阳新闻综合",
+            "urls": [
+              "zb-ayxwzh"
+            ]
+          },
+          {
+            "name": "鹤壁新闻综合",
+            "urls": [
+              "zb-hbxwzh"
+            ]
+          },
+          {
+            "name": "新乡新闻综合",
+            "urls": [
+              "zb-xxxwzh"
+            ]
+          },
+          {
+            "name": "焦作新闻综合",
+            "urls": [
+              "zb-jzxwzh"
+            ]
+          },
+          {
+            "name": "濮阳新闻综合",
+            "urls": [
+              "zb-pyxwzh"
+            ]
+          },
+          {
+            "name": "许昌新闻综合",
+            "urls": [
+              "zb-xcxwzh"
+            ]
+          },
+          {
+            "name": "漯河新闻综合",
+            "urls": [
+              "zb-lhxwzh"
+            ]
+          },
+          {
+            "name": "三门峡新闻综合",
+            "urls": [
+              "zb-smxxwzh"
+            ]
+          },
+          {
+            "name": "南阳新闻综合",
+            "urls": [
+              "zb-nyxwzh"
+            ]
+          },
+          {
+            "name": "商丘新闻综合",
+            "urls": [
+              "zb-sqxwzh"
+            ]
+          },
+          {
+            "name": "信阳新闻综合",
+            "urls": [
+              "zb-xyxwzh"
+            ]
+          },
+          {
+            "name": "周口新闻综合",
+            "urls": [
+              "zb-zkxwzh"
+            ]
+          },
+          {
+            "name": "驻马店新闻综合",
+            "urls": [
+              "zb-zmdxwzh"
+            ]
+          },
+          {
+            "name": "济源新闻综合",
+            "urls": [
+              "zb-jyxwzh"
+            ]
+          },
+          {
+            "name": "新疆维语新闻综合",
+            "urls": [
+              "zb-xjwyzh"
+            ]
+          },
+          {
+            "name": "新疆哈语新闻综合",
+            "urls": [
+              "zb-xjhyzh"
+            ]
+          },
+          {
+            "name": "新疆综艺",
+            "urls": [
+              "zb-xjzy"
+            ]
+          },
+          {
+            "name": "新疆维语影视",
+            "urls": [
+              "zb-xjwyys"
+            ]
+          },
+          {
+            "name": "新疆经济生活",
+            "urls": [
+              "zb-xjjjsh"
+            ]
+          },
+          {
+            "name": "新疆哈语综艺",
+            "urls": [
+              "zb-xjhyzy"
+            ]
+          },
+          {
+            "name": "新疆维语经济生活",
+            "urls": [
+              "zb-xjwyjj"
+            ]
+          },
+          {
+            "name": "新疆体育健康",
+            "urls": [
+              "zb-xjty"
+            ]
+          },
+          {
+            "name": "新疆信息服务",
+            "urls": [
+              "zb-xjxxfw"
+            ]
+          },
+          {
+            "name": "新疆少儿频道",
+            "urls": [
+              "zb-xjse"
+            ]
+          },
+          {
+            "name": "吉林都市频道",
+            "urls": [
+              "zb-jldspd"
+            ]
+          },
+          {
+            "name": "吉林生活频道",
+            "urls": [
+              "zb-jlshpd"
+            ]
+          },
+          {
+            "name": "吉林影视频道",
+            "urls": [
+              "zb-jlyspd"
+            ]
+          },
+          {
+            "name": "吉林乡村频道",
+            "urls": [
+              "zb-jlxcpd"
+            ]
+          },
+          {
+            "name": "吉林综艺文化频道",
+            "urls": [
+              "zb-jlzywhpd"
+            ]
+          },
+          {
+            "name": "松原新闻综合",
+            "urls": [
+              "zb-syzh"
+            ]
+          },
+          {
+            "name": "长春综合频道",
+            "urls": [
+              "zb-cczhpd"
+            ]
+          },
+          {
+            "name": "吉林新闻综合频道",
+            "urls": [
+              "zb-jlxwzhpd"
+            ]
+          },
+          {
+            "name": "四平新闻综合频道",
+            "urls": [
+              "zb-spxwzhpd"
+            ]
+          },
+          {
+            "name": "辽源新闻综合频道",
+            "urls": [
+              "zb-lyxwzhpd"
+            ]
+          },
+          {
+            "name": "白城新闻综合频道",
+            "urls": [
+              "zb-bcxwzhpd"
+            ]
+          },
+          {
+            "name": "通化新闻综合频道",
+            "urls": [
+              "zb-thxwzhpd"
+            ]
+          },
+          {
+            "name": "白山新闻综合频道",
+            "urls": [
+              "zb-bsxwzhpd"
+            ]
+          },
+          {
+            "name": "黑龙江文体频道",
+            "urls": [
+              "zb-hljwtpd"
+            ]
+          },
+          {
+            "name": "黑龙江影视频道",
+            "urls": [
+              "zb-hljyspd"
+            ]
+          },
+          {
+            "name": "黑龙江新闻法治频道",
+            "urls": [
+              "zb-hljxwfzpd"
+            ]
+          },
+          {
+            "name": "黑龙江都市频道",
+            "urls": [
+              "zb-hljdspd"
+            ]
+          },
+          {
+            "name": "黑龙江农业・科教频道",
+            "urls": [
+              "zb-hljnykjpd"
+            ]
+          },
+          {
+            "name": "齐齐哈尔新闻综合频道",
+            "urls": [
+              "zb-qqhexwzhpd"
+            ]
+          },
+          {
+            "name": "鹤岗新闻综合频道",
+            "urls": [
+              "zb-hgxwzhpd"
+            ]
+          },
+          {
+            "name": "黑河新闻综合频道",
+            "urls": [
+              "zb-hhxwzhpd"
+            ]
+          },
+          {
+            "name": "大兴安岭新闻综合频道",
+            "urls": [
+              "zb-dxalxwzhpd"
+            ]
+          },
+          {
+            "name": "山东新闻频道",
+            "urls": [
+              "zb-sdxwpd"
+            ]
+          },
+          {
+            "name": "山东齐鲁频道",
+            "urls": [
+              "zb-sdqlpd"
+            ]
+          },
+          {
+            "name": "山东体育休闲频道",
+            "urls": [
+              "zb-sdtyxx"
+            ]
+          },
+          {
+            "name": "山东生活频道",
+            "urls": [
+              "zb-sdshpd"
+            ]
+          },
+          {
+            "name": "山东综艺频道",
+            "urls": [
+              "zb-sdzypd"
+            ]
+          },
+          {
+            "name": "山东文旅频道",
+            "urls": [
+              "zb-sdwlpd"
+            ]
+          },
+          {
+            "name": "山东农科频道",
+            "urls": [
+              "zb-sdnkpd"
+            ]
+          },
+          {
+            "name": "山东少儿频道",
+            "urls": [
+              "zb-sdsepd"
+            ]
+          },
+          {
+            "name": "济南电视台",
+            "urls": [
+              "zb-jndst"
+            ]
+          },
+          {
+            "name": "淄博电视台",
+            "urls": [
+              "zb-zbdst"
+            ]
+          },
+          {
+            "name": "枣庄电视台",
+            "urls": [
+              "zb-zzdst"
+            ]
+          },
+          {
+            "name": "东营电视台",
+            "urls": [
+              "zb-dydst"
+            ]
+          },
+          {
+            "name": "烟台电视台",
+            "urls": [
+              "zb-ytdst"
+            ]
+          },
+          {
+            "name": "潍坊电视台",
+            "urls": [
+              "zb-wfdst"
+            ]
+          },
+          {
+            "name": "泰安电视台",
+            "urls": [
+              "zb-tadst"
+            ]
+          },
+          {
+            "name": "威海电视台",
+            "urls": [
+              "zb-whdst"
+            ]
+          },
+          {
+            "name": "日照电视台",
+            "urls": [
+              "zb-rzdst"
+            ]
+          },
+          {
+            "name": "临沂电视台",
+            "urls": [
+              "zb-lydst"
+            ]
+          },
+          {
+            "name": "德州电视台",
+            "urls": [
+              "zb-dzdst"
+            ]
+          },
+          {
+            "name": "聊城电视台",
+            "urls": [
+              "zb-lcdst"
+            ]
+          },
+          {
+            "name": "滨州电视台",
+            "urls": [
+              "zb-bzdst"
+            ]
+          },
+          {
+            "name": "菏泽电视台",
+            "urls": [
+              "zb-hzdst"
+            ]
+          },
+          {
+            "name": "济南都市",
+            "urls": [
+              "zb-jndspd"
+            ]
+          },
+          {
+            "name": "济南文旅体育",
+            "urls": [
+              "zb-jnwlty"
+            ]
+          },
+          {
+            "name": "济南生活",
+            "urls": [
+              "zb-jnshpd"
+            ]
+          },
+          {
+            "name": "济南少儿",
+            "urls": [
+              "zb-jnsepd"
+            ]
+          },
+          {
+            "name": "济南鲁中",
+            "urls": [
+              "zb-jnlzpd"
+            ]
+          },
+          {
+            "name": "江苏综艺频道",
+            "urls": [
+              "zb-jszy"
+            ]
+          },
+          {
+            "name": "江苏城市频道",
+            "urls": [
+              "zb-jscs"
+            ]
+          },
+          {
+            "name": "江苏国际",
+            "urls": [
+              "zb-jsgj"
+            ]
+          },
+          {
+            "name": "江苏影视频道",
+            "urls": [
+              "zb-jsys"
+            ]
+          },
+          {
+            "name": "江苏公共新闻频道",
+            "urls": [
+              "zb-jsxw"
+            ]
+          },
+          {
+            "name": "江苏财富天下",
+            "urls": [
+              "zb-cftx"
+            ]
+          },
+          {
+            "name": "江苏体育休闲频道",
+            "urls": [
+              "zb-jsxx"
+            ]
+          },
+          {
+            "name": "无锡新闻综合",
+            "urls": [
+              "zb-wxxwzh"
+            ]
+          },
+          {
+            "name": "无锡娱乐",
+            "urls": [
+              "zb-wxyl"
+            ]
+          },
+          {
+            "name": "无锡都市资讯",
+            "urls": [
+              "zb-wxdszx"
+            ]
+          },
+          {
+            "name": "无锡生活",
+            "urls": [
+              "zb-wxsh"
+            ]
+          },
+          {
+            "name": "无锡经济",
+            "urls": [
+              "zb-wxjj"
+            ]
+          },
+          {
+            "name": "盐城新闻综合",
+            "urls": [
+              "zb-ycxwzh"
+            ]
+          },
+          {
+            "name": "淮安新闻综合",
+            "urls": [
+              "zb-haxwzh"
+            ]
+          },
+          {
+            "name": "泰州新闻综合",
+            "urls": [
+              "zb-qzxwzh"
+            ]
+          },
+          {
+            "name": "连云港新闻综合",
+            "urls": [
+              "zb-lygxwzh"
+            ]
+          },
+          {
+            "name": "宿迁新闻综合",
+            "urls": [
+              "zb-sqxwzh"
+            ]
+          },
+          {
+            "name": "徐州新闻综合",
+            "urls": [
+              "zb-xzxwzh"
+            ]
+          },
+          {
+            "name": "江阴新闻综合",
+            "urls": [
+              "zb-jyxwzh"
+            ]
+          },
+          {
+            "name": "南通新闻综合",
+            "urls": [
+              "zb-ntxwzh"
+            ]
+          },
+          {
+            "name": "宜兴新闻综合",
+            "urls": [
+              "zb-yxxwzh"
+            ]
+          },
+          {
+            "name": "溧水新闻综合",
+            "urls": [
+              "zb-lsxwzh"
+            ]
+          },
+          {
+            "name": "南京新闻综合频道",
+            "urls": [
+              "zb-njxwzhpd"
+            ]
+          },
+          {
+            "name": "南京教科频道",
+            "urls": [
+              "zb-njjkpd"
+            ]
+          },
+          {
+            "name": "南京十八频道",
+            "urls": [
+              "zb-nj18pd"
+            ]
+          },
+          {
+            "name": "成都新闻频道",
+            "urls": [
+              "zb-cdtv1"
+            ]
+          },
+          {
+            "name": "成都经济频道",
+            "urls": [
+              "zb-cdtv2"
+            ]
+          },
+          {
+            "name": "成都生活频道",
+            "urls": [
+              "zb-cdtv3"
+            ]
+          },
+          {
+            "name": "成都影视频道",
+            "urls": [
+              "zb-cdtv4"
+            ]
+          },
+          {
+            "name": "成都公共频道",
+            "urls": [
+              "zb-cdtv5"
+            ]
+          },
+          {
+            "name": "成都少儿频道",
+            "urls": [
+              "zb-cdtv6"
+            ]
+          },
+          {
+            "name": "成都蓉城先锋",
+            "urls": [
+              "zb-cdrcxf"
+            ]
+          },
+          {
+            "name": "成华有线电视",
+            "urls": [
+              "zb-chyx"
+            ]
+          },
+          {
+            "name": "大邑电视台",
+            "urls": [
+              "zb-dytv"
+            ]
+          },
+          {
+            "name": "高新电视台",
+            "urls": [
+              "zb-gxtv"
+            ]
+          },
+          {
+            "name": "金牛电视台",
+            "urls": [
+              "zb-jntv"
+            ]
+          },
+          {
+            "name": "金堂电视台",
+            "urls": [
+              "zb-jttv"
+            ]
+          },
+          {
+            "name": "简阳新闻综合",
+            "urls": [
+              "zb-jyxwzh"
+            ]
+          },
+          {
+            "name": "郫都新闻综合",
+            "urls": [
+              "zb-pdxwzh"
+            ]
+          },
+          {
+            "name": "浦江电视台",
+            "urls": [
+              "zb-pjtv"
+            ]
+          },
+          {
+            "name": "彭州电视台",
+            "urls": [
+              "zb-pztv"
+            ]
+          },
+          {
+            "name": "青白江电视台",
+            "urls": [
+              "zb-qbjtv"
+            ]
+          },
+          {
+            "name": "邛崃电视台",
+            "urls": [
+              "zb-qltv"
+            ]
+          },
+          {
+            "name": "青羊电视台",
+            "urls": [
+              "zb-qytv"
+            ]
+          },
+          {
+            "name": "双流综合",
+            "urls": [
+              "zb-slzh"
+            ]
+          },
+          {
+            "name": "武侯电视台",
+            "urls": [
+              "zb-whtv"
+            ]
+          },
+          {
+            "name": "温江电视台",
+            "urls": [
+              "zb-wjtv"
+            ]
+          },
+          {
+            "name": "新都电视台",
+            "urls": [
+              "zb-xdtv"
+            ]
+          },
+          {
+            "name": "绵阳江油新闻综合",
+            "urls": [
+              "zb-myjyxw"
+            ]
+          },
+          {
+            "name": "绵阳北川综合",
+            "urls": [
+              "zb-mybczh"
+            ]
+          },
+          {
+            "name": "绵阳盐亭综合",
+            "urls": [
+              "zb-myytzh"
+            ]
+          },
+          {
+            "name": "绵阳梓潼综合",
+            "urls": [
+              "zb-myztzh"
+            ]
+          },
+          {
+            "name": "阿坝新闻综合",
+            "urls": [
+              "zb-abxwzh"
+            ]
+          },
+          {
+            "name": "阿坝藏语综合",
+            "urls": [
+              "zb-abzyzh"
+            ]
+          },
+          {
+            "name": "阿坝若尔盖综合",
+            "urls": [
+              "zb-abregzh"
+            ]
+          },
+          {
+            "name": "内江东兴新闻",
+            "urls": [
+              "zb-njdxxw"
+            ]
+          },
+          {
+            "name": "内江资中综合",
+            "urls": [
+              "zb-njzzzh"
+            ]
+          },
+          {
+            "name": "德阳广汉综合",
+            "urls": [
+              "zb-dyghzh"
+            ]
+          },
+          {
+            "name": "凉山甘洛综合",
+            "urls": [
+              "zb-lsglzh"
+            ]
+          },
+          {
+            "name": "凉山冕宁电视",
+            "urls": [
+              "zb-lsmnds"
+            ]
+          },
+          {
+            "name": "广安邻水综合",
+            "urls": [
+              "zb-galszh"
+            ]
+          },
+          {
+            "name": "广安武胜综合",
+            "urls": [
+              "zb-gawszh"
+            ]
+          },
+          {
+            "name": "眉山丹棱综合",
+            "urls": [
+              "zb-msdlzh"
+            ]
+          },
+          {
+            "name": "遂宁蓬溪新闻综合",
+            "urls": [
+              "zb-snpxxwzh"
+            ]
+          },
+          {
+            "name": "南充综合",
+            "urls": [
+              "zb-nczh"
+            ]
+          },
+          {
+            "name": "南充科教生活",
+            "urls": [
+              "zb-nckjsh"
+            ]
+          },
+          {
+            "name": "西藏影视文化",
+            "urls": [
+              "zb-xzys"
+            ]
+          },
+          {
+            "name": "察隅电视台",
+            "urls": [
+              "zb-xzcydst"
+            ]
+          },
+          {
+            "name": "日喀则汉语综合",
+            "urls": [
+              "zb-rkzhyzh"
+            ]
+          },
+          {
+            "name": "日喀则藏语综合",
+            "urls": [
+              "zb-rkzzyzh"
+            ]
+          },
+          {
+            "name": "拉萨综合频道",
+            "urls": [
+              "zb-lszhpd"
+            ]
+          },
+          {
+            "name": "拉萨文化旅游",
+            "urls": [
+              "zb-lswhlypd"
+            ]
+          },
+          {
+            "name": "贵州公共频道",
+            "urls": [
+              "zb-gzggpd"
+            ]
+          },
+          {
+            "name": "贵州影视频道",
+            "urls": [
+              "zb-gzyspd"
+            ]
+          },
+          {
+            "name": "贵州生活频道",
+            "urls": [
+              "zb-gzshpd"
+            ]
+          },
+          {
+            "name": "贵州乡村频道",
+            "urls": [
+              "zb-gzxcpd"
+            ]
+          },
+          {
+            "name": "贵州科教频道",
+            "urls": [
+              "zb-gzkjpd"
+            ]
+          },
+          {
+            "name": "贵州家有购物",
+            "urls": [
+              "zb-gzjygwpd"
+            ]
+          },
+          {
+            "name": "贵州移动频道",
+            "urls": [
+              "zb-gzydpd"
+            ]
+          },
+          {
+            "name": "黔西南综合",
+            "urls": [
+              "zb-qxnzh"
+            ]
+          },
+          {
+            "name": "黔西南公共",
+            "urls": [
+              "zb-qxngg"
+            ]
+          },
+          {
+            "name": "辽宁广播电视台公共频道",
+            "urls": [
+              "zb-lngbdstggpd"
+            ]
+          },
+          {
+            "name": "辽宁广播电视台生活频道",
+            "urls": [
+              "zb-lngbdsttshpd"
+            ]
+          },
+          {
+            "name": "辽宁广播电视台体育休闲频道",
+            "urls": [
+              "zb-lngbdsttyxxpd"
+            ]
+          },
+          {
+            "name": "大连新闻综合",
+            "urls": [
+              "zb-lldlzh"
+            ]
+          },
+          {
+            "name": "大连生活",
+            "urls": [
+              "zb-lldlsh"
+            ]
+          },
+          {
+            "name": "大连文体",
+            "urls": [
+              "zb-lldlwt"
+            ]
+          },
+          {
+            "name": "大连乐天购物",
+            "urls": [
+              "zb-lldlgw"
+            ]
+          },
+          {
+            "name": "福建综合",
+            "urls": [
+              "zb-fjzh"
+            ]
+          },
+          {
+            "name": "福建新闻",
+            "urls": [
+              "zb-fjxw"
+            ]
+          },
+          {
+            "name": "福建乡村振兴公共",
+            "urls": [
+              "zb-fjxc"
+            ]
+          },
+          {
+            "name": "福建电视剧",
+            "urls": [
+              "zb-fjdsj"
+            ]
+          },
+          {
+            "name": "福建旅游",
+            "urls": [
+              "zb-fjly"
+            ]
+          },
+          {
+            "name": "福建经济",
+            "urls": [
+              "zb-fjjj"
+            ]
+          },
+          {
+            "name": "福建文体",
+            "urls": [
+              "zb-fjwt"
+            ]
+          },
+          {
+            "name": "福建少儿",
+            "urls": [
+              "zb-fjse"
+            ]
+          },
+          {
+            "name": "福州新闻综合",
+            "urls": [
+              "zb-fz1"
+            ]
+          },
+          {
+            "name": "漳州新闻综合",
+            "urls": [
+              "zb-zz1"
+            ]
+          },
+          {
+            "name": "泉州新闻综合",
+            "urls": [
+              "zb-qz1"
+            ]
+          },
+          {
+            "name": "三明综合",
+            "urls": [
+              "zb-sm1"
+            ]
+          },
+          {
+            "name": "莆田综合",
+            "urls": [
+              "zb-pt1"
+            ]
+          },
+          {
+            "name": "南平综合",
+            "urls": [
+              "zb-np1"
+            ]
+          },
+          {
+            "name": "龙岩综合",
+            "urls": [
+              "zb-ly1"
+            ]
+          },
+          {
+            "name": "宁德新闻综合",
+            "urls": [
+              "zb-nd1"
+            ]
+          },
+          {
+            "name": "平潭综合",
+            "urls": [
+              "zb-pttv"
+            ]
+          },
+          {
+            "name": "广州综合",
+            "urls": [
+              "zb-gzzh"
+            ]
+          },
+          {
+            "name": "中山综合",
+            "urls": [
+              "zb-zszh"
+            ]
+          },
+          {
+            "name": "1905电影网环球经典电影轮播",
+            "urls": [
+              "zb-1905hqjd"
+            ]
+          },
+          {
+            "name": "1905电影网流金岁月电影轮播",
+            "urls": [
+              "zb-1905ljsy"
+            ]
+          },
+          {
+            "name": "重庆新闻",
+            "urls": [
+              "zb-cqxw"
+            ]
+          },
+          {
+            "name": "经典动画大集合",
+            "urls": [
+              "zb-jddhdjh"
+            ]
+          },
+          {
+            "name": "经典香港电影",
+            "urls": [
+              "zb-jdxgdy"
+            ]
+          },
+          {
+            "name": "抗战经典影片",
+            "urls": [
+              "zb-kzjdyp"
+            ]
+          },
+          {
+            "name": "新片放映厅",
+            "urls": [
+              "zb-xpfyt"
+            ]
+          },
+          {
+            "name": "CHC影迷电影",
+            "urls": [
+              "zb-chcymdy"
+            ]
+          },
+          {
+            "name": "CHC动作电影",
+            "urls": [
+              "zb-chcdzdy"
+            ]
+          },
+          {
+            "name": "CHC家庭影院",
+            "urls": [
+              "zb-chcjtyy"
+            ]
+          },
+          {
+            "name": "和美乡途轮播台",
+            "urls": [
+              "zb-hmxtlbt"
+            ]
+          },
+          {
+            "name": "南方影视",
+            "urls": [
+              "zb-nfys"
+            ]
+          },
+          {
+            "name": "赛事最经典",
+            "urls": [
+              "zb-sszjd"
+            ]
+          },
+          {
+            "name": "体坛名栏汇",
+            "urls": [
+              "zb-ttmlh"
+            ]
+          },
+          {
+            "name": "四海钓鱼",
+            "urls": [
+              "zb-shdy"
+            ]
+          },
+          {
+            "name": "最强综艺趴",
+            "urls": [
+              "zb-zqzyp"
+            ]
+          },
+          {
+            "name": "杭州生活",
+            "urls": [
+              "zb-hzsh"
+            ]
+          },
+          {
+            "name": "24小时轮播",
+            "urls": [
+              "zb-24hlb"
+            ]
+          },
+          {
+            "name": "传奇剧场",
+            "urls": [
+              "zb-cqjc"
+            ]
+          },
+          {
+            "name": "热血剧场",
+            "urls": [
+              "zb-rxjc"
+            ]
+          },
+          {
+            "name": "往昔影院",
+            "urls": [
+              "zb-wxyy"
+            ]
+          },
+          {
+            "name": "生活剧场",
+            "urls": [
+              "zb-shjc"
+            ]
+          },
+          {
+            "name": "国产佳作",
+            "urls": [
+              "zb-gcjz"
+            ]
+          },
+          {
+            "name": "岁月男神",
+            "urls": [
+              "zb-syns"
+            ]
+          },
+          {
+            "name": "心动投送",
+            "urls": [
+              "zb-xdts"
+            ]
+          },
+          {
+            "name": "宅家剧场",
+            "urls": [
+              "zb-zjjc"
+            ]
+          },
+          {
+            "name": "怀旧经典",
+            "urls": [
+              "zb-hjjd"
+            ]
+          },
+          {
+            "name": "放映厅",
+            "urls": [
+              "zb-fyt"
+            ]
+          },
+          {
+            "name": "红色经典",
+            "urls": [
+              "zb-hsjd"
+            ]
+          },
+          {
+            "name": "大咖面对面",
+            "urls": [
+              "zb-dkmdm"
+            ]
+          },
+          {
+            "name": "周润发系列",
+            "urls": [
+              "zb-zrfxl"
+            ]
+          },
+          {
+            "name": "中国天气",
+            "urls": [
+              "zb-zgtq"
+            ]
+          },
+          {
+            "name": "中华特产",
+            "urls": [
+              "zb-zhtc"
+            ]
+          },
+          {
+            "name": "环球旅游",
+            "urls": [
+              "zb-hqly"
+            ]
+          },
+          {
+            "name": "熊猫频道1高清",
+            "urls": [
+              "zb-xm1gq"
+            ]
+          },
+          {
+            "name": "熊猫频道1",
+            "urls": [
+              "zb-xm1"
+            ]
+          },
+          {
+            "name": "熊猫频道2",
+            "urls": [
+              "zb-xm2"
+            ]
+          },
+          {
+            "name": "熊猫频道3",
+            "urls": [
+              "zb-xm3"
+            ]
+          },
+          {
+            "name": "熊猫频道4",
+            "urls": [
+              "zb-xm4"
+            ]
+          },
+          {
+            "name": "熊猫频道5",
+            "urls": [
+              "zb-xm5"
+            ]
+          },
+          {
+            "name": "熊猫频道6",
+            "urls": [
+              "zb-xm6"
+            ]
+          },
+          {
+            "name": "熊猫频道7",
+            "urls": [
+              "zb-xm7"
+            ]
+          },
+          {
+            "name": "熊猫频道8",
+            "urls": [
+              "zb-xm8"
+            ]
+          },
+          {
+            "name": "熊猫频道9",
+            "urls": [
+              "zb-xm9"
+            ]
+          },
+          {
+            "name": "熊猫频道10",
+            "urls": [
+              "zb-xm10"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "咕噜·央视频道",
+        "channel": [
+          {
+            "name": "CCTV1综合",
+            "urls": [
+              "zb-cctv1"
+            ]
+          },
+          {
+            "name": "CCTV2财经",
+            "urls": [
+              "zb-cctv2"
+            ]
+          },
+          {
+            "name": "CCTV3综艺",
+            "urls": [
+              "zb-cctv3"
+            ]
+          },
+          {
+            "name": "CCTV4中文国际",
+            "urls": [
+              "zb-cctv4"
+            ]
+          },
+          {
+            "name": "CCTV5体育",
+            "urls": [
+              "zb-cctv5"
+            ]
+          },
+          {
+            "name": "CCTV5+体育赛事",
+            "urls": [
+              "zb-cctv5p"
+            ]
+          },
+          {
+            "name": "CCTV6电影",
+            "urls": [
+              "zb-cctv6"
+            ]
+          },
+          {
+            "name": "CCTV7国防军事",
+            "urls": [
+              "zb-cctv7"
+            ]
+          },
+          {
+            "name": "CCTV8电视剧",
+            "urls": [
+              "zb-cctv8"
+            ]
+          },
+          {
+            "name": "CCTV9纪录",
+            "urls": [
+              "zb-cctv9"
+            ]
+          },
+          {
+            "name": "CCTV10科教",
+            "urls": [
+              "zb-cctv10"
+            ]
+          },
+          {
+            "name": "CCTV11戏曲",
+            "urls": [
+              "zb-cctv11"
+            ]
+          },
+          {
+            "name": "CCTV12社会与法",
+            "urls": [
+              "zb-cctv12"
+            ]
+          },
+          {
+            "name": "CCTV13新闻",
+            "urls": [
+              "zb-cctv13"
+            ]
+          },
+          {
+            "name": "CCTV14少儿",
+            "urls": [
+              "zb-cctv14"
+            ]
+          },
+          {
+            "name": "CCTV15音乐",
+            "urls": [
+              "zb-cctv15"
+            ]
+          },
+          {
+            "name": "CCTV16奥林匹克",
+            "urls": [
+              "zb-cctv16"
+            ]
+          },
+          {
+            "name": "CCTV17农业农村",
+            "urls": [
+              "zb-cctv17"
+            ]
+          },
+          {
+            "name": "CCTV4欧洲",
+            "urls": [
+              "zb-cctv4oz"
+            ]
+          },
+          {
+            "name": "CCTV4美洲",
+            "urls": [
+              "zb-cctv4mz"
+            ]
+          },
+          {
+            "name": "CGTN外语记录",
+            "urls": [
+              "zb-cgtnwyjl"
+            ]
+          },
+          {
+            "name": "CGTN阿拉伯语",
+            "urls": [
+              "zb-cgtnalby"
+            ]
+          },
+          {
+            "name": "CGTN西班牙语",
+            "urls": [
+              "zb-cgtnxbyy"
+            ]
+          },
+          {
+            "name": "CGTN法语",
+            "urls": [
+              "zb-cgtnfy"
+            ]
+          },
+          {
+            "name": "CGTN俄语",
+            "urls": [
+              "zb-cgtney"
+            ]
+          },
+          {
+            "name": "CGTN",
+            "urls": [
+              "zb-cgtn"
+            ]
+          },
+          {
+            "name": "CCTV4K",
+            "urls": [
+              "zb-cctv4k"
+            ]
+          },
+          {
+            "name": "CCTV8K",
+            "urls": [
+              "zb-cctv8k"
+            ]
+          },
+          {
+            "name": "CCTV风云剧场",
+            "urls": [
+              "zb-cctvfyjcpd"
+            ]
+          },
+          {
+            "name": "CCTV第一剧场",
+            "urls": [
+              "zb-cctvdyjcpd"
+            ]
+          },
+          {
+            "name": "CCTV怀旧剧场",
+            "urls": [
+              "zb-cctvhjjcpd"
+            ]
+          }
+        ]
+      }
+    ]
+  }]
+}
