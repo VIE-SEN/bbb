@@ -1,8 +1,0 @@
-{
-  "lives": [{
-    "name": "直播",
-    "epg": "http://116.62.107.79/utu/diyp.php?ch={name}&date={date}",
-    "groups": [
-    ]
-  }]
-}
