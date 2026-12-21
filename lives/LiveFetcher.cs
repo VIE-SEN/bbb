@@ -44,6 +44,7 @@ class Program
     static List<string> adKw = AD_KEYWORDS.Select(s => s.ToLowerInvariant()).ToList();
     static int filteredCount = 0;
     static bool guluOnly = false;   // -gonly: 跳过 qmtv 主流程, 仅测试咕噜源
+    static bool guluProbe = false;  // -gprobe: 咕噜直链解析诊断模式 (顺序解析前 8 个频道并打印模板匹配细节)
 
     class Group { public string Name; public Dictionary<string, List<string>> Chs = new Dictionary<string, List<string>>(); }
     static List<Group> groups = new List<Group>();
@@ -69,6 +70,7 @@ class Program
             else if (a == "-gv" && i + 1 < args.Length) GuluClient.AppVer = args[++i];
             else if (a == "-gb" && i + 1 < args.Length) GuluClient.AppBuild = args[++i];
             else if (a == "-gonly") guluOnly = true;
+            else if (a == "-gprobe") guluProbe = true;
             else target = a;
         }
         if (outFile == null) outFile = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "sss.json");
@@ -557,12 +559,47 @@ class Program
         GuluClient.Resp br = client.Boot();
         if (br.code != 0) throw new Exception("设备注册失败 code=" + br.code + " " + br.msg);
         Console.WriteLine("[咕噜] 设备注册 code=0 deviceId=" + did + " 版本=" + GuluClient.AppVer + "/" + GuluClient.AppBuild);
+        client.ParseBoot(br.data);
+        Console.WriteLine("[咕噜] boot 下发: 解析模板 " + client.ParseTemplates.Count + " 个 | 播放源 " + client.PlaySources.Count + " 个");
+        foreach (string[] t in client.ParseTemplates)
+            Console.WriteLine("[咕噜]   模板: " + t[0] + " -> " + Brief(t[1], 70) + " (json字段: " + t[3] + ")");
+        foreach (string[] s in client.PlaySources)
+            Console.WriteLine("[咕噜]   播放源: 代码=" + s[1] + " 名称=" + s[0]);
         GuluClient.Resp resp = client.Request(3, 76, new byte[0]);   // 直播列表
         if (resp.code != 0) throw new Exception("直播列表 code=" + resp.code + " " + resp.msg);
         Console.WriteLine("[咕噜] 直播列表 code=0 data=" + (resp.data == null ? 0 : resp.data.Length) + " 字节");
         List<GuluClient.LiveCh> chs = GuluClient.ParseLive(resp.data);
-        foreach (GuluClient.LiveCh ch in chs)
-            AddCh("咕噜·" + ch.group, ch.name, new List<string> { ch.url });
+
+        // 直播列表解析模板: 优先名称含「直播」的模板 (zb-* 前缀不在播放源表), 兜底「总接口」
+        string[] liveTpl = client.ParseTemplates.FirstOrDefault(t => t[0].Contains("直播"));
+        if (liveTpl == null) liveTpl = client.ParseTemplates.FirstOrDefault(t => t[0].Contains("总接口"));
+        Console.WriteLine("[咕噜] 直播解析模板: " + (liveTpl == null ? "无(将跳过全部)" : liveTpl[0] + " -> " + Brief(liveTpl[1], 70)));
+
+        // 并发解析播放直链: 直连 http 原样保留; 带前缀串 (zb-xxx 等) 用直播模板解析
+        string[] urls = new string[chs.Count];
+        if (guluProbe)
+        {
+            int n = Math.Min(8, chs.Count);
+            for (int i = 0; i < n; i++)
+                Console.WriteLine("[诊断] #" + i + " " + chs[i].url + " -> " +
+                    Brief(client.ResolveWith(chs[i].url, liveTpl, true) ?? "失败 diag=" + client.Diag, 100));
+            return;
+        }
+        if (chs.Count > 0 && liveTpl != null)
+            System.Threading.Tasks.Parallel.For(0, chs.Count,
+                new System.Threading.Tasks.ParallelOptions { MaxDegreeOfParallelism = 12 },
+                i => { urls[i] = client.ResolveWith(chs[i].url, liveTpl); });
+        int okN = 0, skipN = 0;
+        for (int i = 0; i < chs.Count; i++)
+        {
+            if (GuluClient.PlayableUrl(urls[i]))
+            {
+                AddCh("咕噜·" + chs[i].group, chs[i].name, new List<string> { urls[i] });
+                okN++;
+            }
+            else skipN++;
+        }
+        Console.WriteLine("[咕噜] 直链解析: 可播 " + okN + " | 跳过 " + skipN);
         int gg = 0, gc = 0, gu = 0;
         foreach (Group g in groups)
             if (g.Name.StartsWith("咕噜·"))
@@ -680,7 +717,7 @@ class Program
         catch (Exception ex) { Console.WriteLine("[咕噜] 写入版本记录失败: " + ex.Message); }
     }
 
-    static string Brief(string s, int n)
+    public static string Brief(string s, int n)
     {
         if (string.IsNullOrEmpty(s)) return "";
         return s.Length <= n ? s : s.Substring(0, n) + "...";
@@ -1292,6 +1329,158 @@ class GuluClient
     public Resp Boot()
     {
         return Request(1, 0, BuildBootPayload(DeviceId));
+    }
+
+    // ==================== 播放地址解析 (boot 下发模板) ====================
+    // boot 响应 data: #7 {2:名称, 3:URL模板, 4:返回类型, 10:JSON字段} / #4 {2:名称, 3:播放源代码}
+    public readonly List<string[]> ParseTemplates = new List<string[]>();
+    public readonly List<string[]> PlaySources = new List<string[]>();
+
+    public void ParseBoot(byte[] data)
+    {
+        ParseTemplates.Clear(); PlaySources.Clear();
+        if (data == null || data.Length == 0) return;
+        List<GuluProto.F> top;
+        try { top = GuluProto.Decode(data); } catch { return; }
+        foreach (GuluProto.F f in GuluProto.All(top, 7))
+        {
+            if (f.w != 2) continue;
+            try
+            {
+                List<GuluProto.F> m = GuluProto.Decode(f.bb);
+                GuluProto.F nm = GuluProto.Find(m, 2, 2);
+                GuluProto.F url = GuluProto.Find(m, 3, 2);
+                GuluProto.F tp = GuluProto.Find(m, 4, 2);
+                GuluProto.F jk = GuluProto.Find(m, 10, 2);
+                if (nm != null && url != null)
+                    ParseTemplates.Add(new string[] {
+                        GuluProto.Text(nm), GuluProto.Text(url),
+                        tp == null ? "json" : GuluProto.Text(tp),
+                        jk == null ? "url" : GuluProto.Text(jk) });
+            }
+            catch { }
+        }
+        foreach (GuluProto.F f in GuluProto.All(top, 4))
+        {
+            if (f.w != 2) continue;
+            try
+            {
+                List<GuluProto.F> m = GuluProto.Decode(f.bb);
+                GuluProto.F nm = GuluProto.Find(m, 2, 2);
+                GuluProto.F cd = GuluProto.Find(m, 3, 2);
+                if (nm != null && cd != null) PlaySources.Add(new string[] { GuluProto.Text(nm), GuluProto.Text(cd) });
+            }
+            catch { }
+        }
+    }
+
+    // 按播放源代码匹配解析模板: 播放源 code→名称, 名称精确→包含→「总接口」兜底→首个
+    public string[] FindTemplate(string code)
+    {
+        string name = null;
+        foreach (string[] s in PlaySources) if (s[1] == code) name = s[0];
+        if (name != null)
+        {
+            foreach (string[] t in ParseTemplates) if (t[0] == name) return t;
+            foreach (string[] t in ParseTemplates)
+                if (t[0].Contains(name) || name.Contains(t[0])) return t;
+        }
+        foreach (string[] t in ParseTemplates) if (t[0].Contains("总接口")) return t;
+        return ParseTemplates.Count > 0 ? ParseTemplates[0] : null;
+    }
+
+    // 带前缀串 (zb-xm5 等) 用 boot 模板拼接后 GET, 从返回 JSON 提取真实播放地址; 直连 http 原样返回
+    public string Diag = "";
+
+    public string ResolvePlayUrl(string raw, bool verbose = false)
+    {
+        if (raw == null) return null;
+        raw = raw.Trim();
+        if (raw.Length == 0) return null;
+        if (raw.StartsWith("http://") || raw.StartsWith("https://")) return raw;
+        Diag = "";
+        int p1 = raw.IndexOf('_'), p2 = raw.IndexOf('-');
+        int p = p1 < 0 ? p2 : (p2 < 0 ? p1 : Math.Min(p1, p2));
+        if (p <= 0) { if (verbose) Diag = "无前缀分隔符"; return null; }
+        string[] tpl = FindTemplate(raw.Substring(0, p));
+        if (tpl == null) { if (verbose) Diag = "无匹配模板"; return null; }
+        return ResolveWith(raw, tpl, verbose);
+    }
+
+    // 用指定模板解析 (直播列表的 zb-* 前缀不在播放源表, 需直接指定「直播」模板)
+    public string ResolveWith(string raw, string[] tpl, bool verbose = false)
+    {
+        if (raw == null || tpl == null) return null;
+        raw = raw.Trim();
+        if (raw.Length == 0) return null;
+        if (raw.StartsWith("http://") || raw.StartsWith("https://")) return raw;
+        Diag = verbose ? "tpl=" + tpl[0] + " key=" + tpl[3] + " " : "";
+        try
+        {
+            HttpWebRequest req = (HttpWebRequest)WebRequest.Create(tpl[1] + raw);
+            req.UserAgent = "Mozilla/5.0 (Linux; Android 11; Pixel 4) AppleWebKit/537.36 MyTV/1.0";
+            req.Timeout = 12000;
+            req.ReadWriteTimeout = 12000;
+            req.Proxy = null;
+            using (HttpWebResponse resp = (HttpWebResponse)req.GetResponse())
+            using (var sr = new StreamReader(resp.GetResponseStream(), Encoding.UTF8))
+            {
+                string body = sr.ReadToEnd();
+                if (verbose) Diag += "http" + (int)resp.StatusCode + " body=" + Program.Brief(body.Replace("\r", " ").Replace("\n", " "), 150);
+                return ExtractJsonString(body, tpl[3]);
+            }
+        }
+        catch (Exception ex)
+        {
+            if (verbose) Diag += "异常: " + ex.Message;
+            return null;
+        }
+    }
+
+    // 从 JSON 文本提取 "key":"value" 单层字符串值
+    public static string ExtractJsonString(string json, string key)
+    {
+        if (json == null || key == null) return null;
+        int k = json.IndexOf("\"" + key + "\"");
+        if (k < 0) return null;
+        int colon = json.IndexOf(':', k + key.Length + 2);
+        if (colon < 0) return null;
+        int i = colon + 1;
+        while (i < json.Length && (json[i] == ' ' || json[i] == '\t')) i++;
+        if (i >= json.Length || json[i] != '"') return null;
+        var sb = new StringBuilder();
+        for (int j = i + 1; j < json.Length; j++)
+        {
+            char ch = json[j];
+            if (ch == '\\')
+            {
+                if (j + 1 < json.Length)
+                {
+                    char n = json[++j];
+                    if (n == 'n') sb.Append('\n');
+                    else if (n == 't') sb.Append('\t');
+                    else if (n == 'r') sb.Append('\r');
+                    else if (n == 'u' && j + 4 < json.Length)
+                    {
+                        try { sb.Append((char)Convert.ToInt32(json.Substring(j + 1, 4), 16)); j += 4; }
+                        catch { }
+                    }
+                    else sb.Append(n);
+                }
+            }
+            else if (ch == '"') break;
+            else sb.Append(ch);
+        }
+        return sb.Length == 0 ? null : sb.ToString();
+    }
+
+    public static bool PlayableUrl(string u)
+    {
+        if (u == null) return false;
+        u = u.Trim();
+        if (!u.StartsWith("http://") && !u.StartsWith("https://")) return false;
+        string low = u.ToLowerInvariant();
+        return !low.EndsWith(".html") && !low.EndsWith(".htm") && !low.EndsWith(".shtml");
     }
 
     // envelope{1:seq,2:cat,3:method,4:deviceId,5:空,6:payload,7:毫秒时间戳}
