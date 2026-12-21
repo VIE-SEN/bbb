@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add lives/sss.json lives/sss_qimi.json lives/sss_gulu.json lives/sss_lanlu.json
+          git add lives/sss.json lives/sss_qimi.json lives/sss_gulu.json lives/sss_fyzb.json lives/gulu_version.json lives/fyzb.txt
           if (git diff --cached --quiet) {
             Write-Output "没有文件更新，不执行 commit/push"
           } else {
